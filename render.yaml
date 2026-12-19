@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: exness-discipline-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: REPORT_TIMEZONE
+        value: UTC
