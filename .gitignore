@@ -24,3 +24,5 @@ next-env.d.ts
 .idea/
 .DS_Store
 Thumbs.db
+!frontend/src/lib/
+!frontend/src/lib/**
